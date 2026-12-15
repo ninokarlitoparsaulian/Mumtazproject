@@ -55,7 +55,21 @@ nav a:hover { color: var(--text); }
   align-items: center;
   text-align: center;
   padding: 80px 8%;
+  position: relative;
+  overflow: hidden;
 }
+
+/* Ukiran bunga di belakang teks hero */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/bunga.svg") center / min(900px, 100%) auto no-repeat;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.hero > * { position: relative; z-index: 1; }
 
 .eyebrow {
   text-transform: uppercase;

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <g id="flower" fill="none" stroke="#b59a7a" stroke-width="1.5">
+      <ellipse cx="0" cy="-16" rx="9" ry="16"/>
+      <ellipse cx="0" cy="-16" rx="9" ry="16" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-16" rx="9" ry="16" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-16" rx="9" ry="16" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-16" rx="9" ry="16" transform="rotate(288)"/>
+      <circle r="4"/>
+    </g>
+    <g id="leaf" fill="none" stroke="#b59a7a" stroke-width="1.5">
+      <path d="M0 0 Q30 -25 70 0 Q30 25 0 0 Z"/>
+    </g>
+    <g id="side" fill="none" stroke="#b59a7a" stroke-width="1.5">
+      <path d="M400 460 C320 430 180 420 150 300 S110 150 200 90"/>
+      <use href="#leaf" transform="translate(230 400) rotate(-20)"/>
+      <use href="#leaf" transform="translate(160 290) rotate(-110)"/>
+      <use href="#leaf" transform="translate(150 200) rotate(-60)"/>
+      <use href="#flower" transform="translate(200 90)"/>
+      <use href="#flower" transform="translate(300 420) scale(0.6)"/>
+      <use href="#flower" transform="translate(140 340) scale(0.75)"/>
+    </g>
+  </defs>
+  <use href="#side"/>
+  <use href="#side" transform="translate(800 0) scale(-1 1)"/>
+</svg>
